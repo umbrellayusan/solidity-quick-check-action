@@ -1,0 +1,16 @@
+name: Crypto Winter Solidity Quick Check
+description: Scan Solidity source locally for ten risk patterns and summarize the results.
+author: Crypto Winter
+branding:
+  icon: shield
+  color: blue
+inputs:
+  paths:
+    description: Comma- or newline-separated workspace-relative Solidity files or directories.
+    default: '.'
+  fail-on-high:
+    description: Fail the step if High findings are present.
+    default: 'false'
+runs:
+  using: node24
+  main: index.js
