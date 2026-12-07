@@ -1,5 +1,7 @@
 # Crypto Winter Solidity Quick Check
 
+[![Crypto Winter Index](https://crypto-winter.xyz/badge/crypto-winter-index.svg)](https://crypto-winter.xyz/crypto-winter/)
+
 Run ten lightweight Solidity checks in GitHub Actions with zero package dependencies. The job summary contains aggregate High, Medium, and Info counts. Scanning uses the checked-out workspace and makes no network requests. The scanner runs locally on Node.js 20 or newer. The action uses Node.js 24 on GitHub-hosted runners. [GitHub runner runtime update](https://github.blog/changelog/2026-09-23-node-20-is-no-longer-available-in-github-actions/)
 
 ```yaml
